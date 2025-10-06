@@ -1,0 +1,16 @@
+@font-face {
+	font-family: 'Share Tech Mono';
+	src: url('../assets/share_tech_mono.woff2') format('woff2');
+	font-display: swap;
+}
+
+:root, [data-bs-theme=dark] {
+	--bs-primary: #e56f00;
+	--bs-primary-rgb: 255, 123, 0;
+}
+
+body {
+	background-color: #121212;
+	color: #f1f1f1;
+	font-family: 'Share Tech Mono', monospace;
+}
